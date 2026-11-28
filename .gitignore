@@ -1,0 +1,19 @@
+# Object files
+*.o
+
+# Executable files
+a.out
+*.exe
+
+# Build directories
+build/
+
+# Debugging files
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment variables and secrets
+.env
