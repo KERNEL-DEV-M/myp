@@ -17,3 +17,5 @@ build/
 
 # Environment variables and secrets
 .env
+ssh_key.txt
+ssh_key.txt
